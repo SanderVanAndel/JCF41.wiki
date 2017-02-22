@@ -1,8 +1,8 @@
 
 ##List
 
--ArrayList
--LinkedList
+- ArrayList
+- LinkedList
 
 ##Map
 
