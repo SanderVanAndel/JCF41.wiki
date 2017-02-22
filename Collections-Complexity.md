@@ -1,6 +1,8 @@
 
 ##List
-- banana
+
+-ArrayList
+-LinkedList
 
 ##Map
 
